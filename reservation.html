@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | The Azure Coast</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Azure Coast</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reservation.html">Booking</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="chefs.html">Chefs</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="multimedia.html">More</a></li>
+                </ul>
+        </nav>
+    </header>
+
+    <section style="padding-top: 15rem;">
+        <div class="section-title" style="text-align: center;">
+            <p style="color: var(--primary); text-transform: uppercase; font-weight: 700; letter-spacing: 2px;">Reservations</p>
+            <h2>Join our Table</h2>
+        </div>
+        
+        <form id="reservation-form" style="max-width: 800px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="E.g. Elena Rossi">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="elena@example.com">
+                </div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                <div class="form-group">
+                    <label>Preferred Date</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <select>
+                        <option>2 People</option>
+                        <option>4 People</option>
+                        <option>6+ People</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group" style="margin-top: 20px;">
+                <label>Special Notes</label>
+                <textarea rows="4" placeholder="Allergies, anniversaries, etc."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%; margin-top: 30px;">Request Reservation</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Azure Coast. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+

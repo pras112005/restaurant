@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap');
+
+:root {
+    --primary: #00b4d8;
+    --secondary: #0077b6;
+    --accent: #e6bb4f;
+    --text: #21222e;
+    --bg: #ffffff;
+    --bg-alt: #f8f9fa;
+    --glass: rgba(0, 48, 73, 0.8);
+    --shadow: 0 10px 30px rgba(0, 119, 182, 0.1);
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+header {
+    position: fixed;
+    top: 40px;
+    left: 45%;
+    transform: translateX(-50%);
+    width: 95%;
+    max-width: 1200px;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    background: transparent;
+    pointer-events: none;
+    /* Allow clicks through the gap */
+}
+
+header * {
+    pointer-events: auto;
+    /* Re-enable clicks for logo and nav */
+}
+
+.logo {
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.2rem;
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    transition: var(--transition);
+    opacity: 0.9;
+}
+
+nav ul li a:hover {
+    color: var(--primary);
+    opacity: 1;
+}
+
+.hero {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 0 10%;
+    background: linear-gradient(135deg, #caf0f8 0%, #ffffff 100%);
+}
+
+.hero-content {
+    padding-right: 50px;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    line-height: 1.1;
+    color: var(--secondary);
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    height: 70%;
+    margin-top: 50px;
+    background: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80') center/cover;
+    border-radius: 30px;
+    box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: var(--secondary);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 119, 182, 0.3);
+}
+
+.btn:hover {
+    background: var(--primary);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 119, 182, 0.4);
+}
+
+section {
+    padding: 8rem 10%;
+}
+
+.section-title {
+    margin-bottom: 5rem;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: var(--secondary);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+}
+
+.card {
+    background: var(--bg-alt);
+    padding: 3rem;
+    border-radius: 25px;
+    transition: var(--transition);
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+}
+
+.card:hover {
+    transform: scale(1.03);
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+form {
+    background: #f1f1f1;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(0, 180, 216, 0.1);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    background: var(--bg-alt);
+    border: 1px solid #ddd;
+    padding: 0.8rem;
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+table {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+th {
+    background: var(--secondary);
+    color: white;
+    padding: 1.5rem;
+    font-size: 1.1rem;
+}
+
+td {
+    padding: 1.5rem;
+    background: white;
+}
+
+marquee {
+    display: block;
+    background: var(--accent);
+    color: rgb(65, 63, 63);
+    padding: 10px;
+    font-weight: 700;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+footer {
+    background: var(--secondary);
+    color: white;
+    padding: 2rem 10%;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    height: 400px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0, 119, 182, 0.2);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.15);
+}
+
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(transparent, rgba(0, 119, 182, 0.9));
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 30px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.faq-item {
+    background: #f8f9fa;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 15px;
+    transition: var(--transition);
+}
+
+.faq-item:hover {
+    transform: translateX(10px);
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.faq-question {
+    font-weight: 700;
+    color: var(--secondary);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.faq-answer {
+    color: var(--text);
+    line-height: 1.6;
+}
